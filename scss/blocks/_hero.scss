@@ -1,0 +1,160 @@
+.hero {
+  background-color: $color-solitude-2;
+
+  @include vp-767 {
+    padding-bottom: 30px;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+
+    @include vp-1023 {
+      gap: 40px;
+      max-width: 100%;
+    }
+
+    @include vp-767 {
+      flex-direction: column;
+      position: relative;
+      gap: 5px;
+    }
+  }
+
+  &__image {
+    width: 660px;
+    height: 640px;
+
+    @include vp-1023 {
+      width: 420px;
+      height: 410px;
+    }
+
+    @include vp-767 {
+      width: 375px;
+      height: 364px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 222px;
+    }
+  }
+
+  &__content {
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 35%;
+
+    @include vp-1023 {
+      padding: 58px 0;
+      width: 35%;
+    }
+
+    @include vp-767 {
+      padding: 40px 0 240px;
+      width: 100%;
+      align-items: center;
+    }
+  }
+
+  &__btn {
+    width: 272px;
+
+    @include vp-1023 {
+      width: 244px;
+    }
+
+    @include vp-767 {
+      margin: 0 auto;
+      z-index: 1;
+    }
+  }
+
+  &__heading {
+    margin: 0 0 24px;
+    font-size: 40px;
+    line-height: 48px;
+
+    @include vp-1023 {
+      font-size: 32px;
+      line-height: 38px;
+      margin-bottom: 20px;
+    }
+
+    @include vp-767 {
+      text-align: center;
+    }
+  }
+
+  &__heading-highlight {
+    color: $color-royal-blue-1;
+  }
+
+  &__description {
+    margin: 0 0 48px;
+    font-size: 18px;
+    line-height: 24px;
+
+    @include vp-1023 {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+
+    @include vp-767 {
+      text-align: center;
+    }
+  }
+
+  &--partners {
+    @include vp-767 {
+      padding-bottom: 40px;
+    }
+
+    .hero__heading {
+      margin: 0 0 48px 0;
+
+      @include vp-1023 {
+        margin-bottom: 35px;
+      }
+    }
+
+    .hero__wrapper {
+      display: flex;
+      align-items: center;
+      gap: 180px;
+
+      @include vp-1023 {
+        gap: 50px;
+      }
+
+      @include vp-767 {
+        gap: unset;
+      }
+    }
+
+    .hero__image {
+
+      @include vp-1023 {
+        width: 420px;
+        height: 410px;
+      }
+
+      @include vp-767 {
+        top: 154px;
+      }
+    }
+
+    .hero__btn {
+      width: 258px;
+
+      @include vp-1023 {
+        width: 233px;
+      }
+    }
+  }
+
+
+}
